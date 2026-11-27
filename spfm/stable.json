@@ -1,0 +1,9 @@
+{
+  "product": "SPFM",
+  "version": "2026.11.25.1",
+  "minimum_agent_version": "1.0.0",
+  "installer_url": "https://updates.accurix.in/downloads/spfm/Accurix-SPFM-Update-2026.11.25.1.exe",
+  "sha256": "2534a4de5a1adbbf4cc6c0907a59e5eb710425ee580d161a0564254b7d7de25c",
+  "installer_arguments": "--automatic",
+  "release_notes": "Current SPFM release with the Marketing Department Control Centre, campaigns and approvals, department goals, Graphics Studio, Design Desk and Print Studio."
+}

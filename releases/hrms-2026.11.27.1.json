@@ -1,0 +1,14 @@
+{
+  "product": "HRMS",
+  "version": "2026.11.27.1",
+  "release_type": "offline_existing_server_update",
+  "application_build": "AHRMS-20261127-04",
+  "download_url": "https://updates.accurix.in/downloads/hrms/Accurix-HRMS-Update-2026.11.27.1.exe",
+  "sha256": "2399bb362178c451dd4ff58ad69f9e4c1d229a59631726507213678547b16e2d",
+  "database_migration": false,
+  "release_notes": [
+    "Password recovery page now has the blue support email button.",
+    "HRMS app build AHRMS-20261127-04.",
+    "Existing-server offline installer; service restart required."
+  ]
+}

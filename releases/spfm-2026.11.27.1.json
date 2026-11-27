@@ -1,0 +1,14 @@
+{
+  "product": "SPFM",
+  "version": "2026.11.27.1",
+  "release_type": "offline_existing_server_update",
+  "build_id": "sTKphWm6J8WCO6btdKgtB",
+  "download_url": "https://updates.accurix.in/downloads/spfm/Accurix-SPFM-Update-2026.11.27.1.exe",
+  "sha256": "8a57dcc25ab63bf93608cfdfb1b7a0224427273d130b2ad796ed6135061603b2",
+  "database_migration": false,
+  "release_notes": [
+    "Password recovery page now uses the support email card.",
+    "SPFM build ID sTKphWm6J8WCO6btdKgtB.",
+    "Existing-server offline installer; service restart required."
+  ]
+}

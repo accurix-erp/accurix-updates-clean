@@ -1,0 +1,9 @@
+{
+  "product": "HRMS",
+  "version": "2026.11.25.1",
+  "minimum_agent_version": "1.0.0",
+  "installer_url": "https://updates.accurix.in/downloads/hrms/Accurix-HRMS-Update-2026.11.25.1.exe",
+  "sha256": "5a4cab066180a6566aa2d4642108f002034f2c853eceb3f24c98c9ee0ea4b8ad",
+  "installer_arguments": "--automatic",
+  "release_notes": "Current HRMS release with Marketing Lite campaign planning, content calendar, CRM-linked enquiries and CSV performance report."
+}

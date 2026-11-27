@@ -1,0 +1,8 @@
+# Signing keys and temporary release/build data must never enter this public repo.
+*.dpapi
+private.xml
+private.key
+Build/
+release-assets/
+*.pdb
+*.log
