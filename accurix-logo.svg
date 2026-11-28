@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 64" role="img" aria-label="Accurix">
-  <path fill="#092b51" d="M53 42 74 3l10 19-8 4-3-7-11 20z"/>
-  <path fill="#087bb9" d="m83 29 8 13H80l-5-9z"/>
-  <path fill="#159de1" d="M58 43c11-18 27-24 44-26-14 7-27 16-35 26z"/>
-  <g transform="translate(9 0)" fill="none" stroke="#163958" stroke-width="2.7" stroke-linejoin="round">
-    <path d="m8 58 6-10 6 10m-9-3h6M39 48h-10l-3 3v4l3 3h10m18-10H47l-3 3v4l3 3h10m6-10v7l3 3h7l3-3v-7m7 10V48h11l2 2v2l-2 2H83m8 0 6 4m7-10v10m7-10 12 10"/>
-    <path stroke="#087bb9" d="m111 58 12-10"/>
-  </g>
-</svg>
