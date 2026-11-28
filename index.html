@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071b36">
+  <meta name="description" content="Meet Accurix HRMS and Smart Finance Manager: focused software for people operations, finance, business workflows and creative marketing services.">
+  <meta property="og:title" content="Accurix | Software for people and business">
+  <meta property="og:description" content="Two focused workspaces for people operations and finance, from Accurix.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://updates.accurix.in/assets/accurix/accurix-hero.webp">
+  <title>Accurix | Software for People and Business</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #102544;
+      --muted: #526984;
+      --blue: #155eef;
+      --blue-dark: #0c47c9;
+      --line: #dbe5f1;
+      --paper: #f4f7fb;
+      --white: #fff;
+      --navy: #071b36;
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; min-width: 320px; color: var(--ink); background: var(--paper); }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid #7db2ff; outline-offset: 3px; }
+    .skip-link { position: absolute; left: 1rem; top: -4rem; z-index: 20; background: var(--white); padding: .7rem 1rem; border-radius: .6rem; }
+    .skip-link:focus { top: 1rem; }
+    .container { width: min(1180px, calc(100% - 40px)); margin-inline: auto; }
+    .site-header { position: absolute; inset: 0 0 auto; z-index: 5; color: var(--white); }
+    .nav { min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 24px; border-bottom: 1px solid #ffffff26; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; color: inherit; text-decoration: none; font-weight: 750; letter-spacing: .08em; }
+    .brand-logo { display: block; width: 114px; height: auto; padding: 5px 8px; border-radius: 9px; background: #fff; }
+    .nav-links { display: flex; align-items: center; gap: clamp(16px, 3vw, 34px); }
+    .nav-links a { color: #e7efff; text-decoration: none; font-size: .95rem; font-weight: 600; }
+    .nav-links a:hover { color: #fff; }
+    .nav-links .nav-cta { padding: 11px 16px; background: var(--blue); border-radius: 10px; color: white; }
+    .hero { min-height: 680px; display: grid; align-items: center; padding: 118px 0 76px; color: var(--white); background: var(--navy) url("https://updates.accurix.in/assets/accurix/accurix-hero.webp") center / cover no-repeat; position: relative; isolation: isolate; }
+    .hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, #071b36 0%, #071b36f2 33%, #071b36b5 57%, #071b3650 100%); }
+    .hero-copy { max-width: 650px; }
+    .eyebrow { color: #8bbcff; font-size: .82rem; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { max-width: 680px; margin: 20px 0 18px; font-size: clamp(2.8rem, 6.4vw, 5.4rem); line-height: 1.02; letter-spacing: -.045em; }
+    .hero-copy > p { max-width: 580px; color: #d5e3f7; font-size: clamp(1.08rem, 2vw, 1.24rem); line-height: 1.7; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 18px; border-radius: 11px; text-decoration: none; font-weight: 750; transition: transform .18s ease, background .18s ease; }
+    .button:hover { transform: translateY(-2px); }
+    .button-primary { color: white; background: var(--blue); }
+    .button-primary:hover { background: #0c6aff; }
+    .button-light { color: white; border: 1px solid #ffffff70; background: #ffffff12; }
+    .button-outline { color: var(--blue-dark); border: 1px solid #bfd4f7; background: white; }
+    .hero-note { margin-top: 26px; color: #afc4df; font-size: .9rem; }
+    .section { padding: 96px 0; }
+    .section-heading { max-width: 740px; margin-bottom: 38px; }
+    .section-heading .eyebrow { color: var(--blue); }
+    .section-heading h2 { margin: 13px 0 14px; font-size: clamp(2rem, 4vw, 3.3rem); line-height: 1.12; letter-spacing: -.035em; }
+    .section-heading p { color: var(--muted); font-size: 1.1rem; line-height: 1.7; margin-bottom: 0; }
+    .product-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+    .product-card { overflow: hidden; background: var(--white); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 12px 30px #16395b0b; }
+    .product-image { display: block; width: 100%; aspect-ratio: 16 / 8.6; object-fit: cover; background: #dfe9f6; }
+    .product-content { padding: 28px; }
+    .product-content .eyebrow { color: var(--blue); }
+    .product-content h3 { margin: 9px 0 12px; font-size: 1.8rem; letter-spacing: -.025em; }
+    .product-content > p { color: var(--muted); line-height: 1.65; }
+    .feature-list { list-style: none; display: grid; gap: 11px; padding: 0; margin: 22px 0 26px; }
+    .feature-list li { display: flex; align-items: flex-start; gap: 11px; line-height: 1.5; color: #203a5b; }
+    .check { flex: 0 0 22px; width: 22px; height: 22px; display: grid; place-items: center; color: #087e65; background: #e2f7f0; border-radius: 50%; font-size: .78rem; font-weight: 800; margin-top: 1px; }
+    .product-content .button { width: 100%; }
+    .marketing { background: #eaf1fb; }
+    .marketing-layout { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(30px, 6vw, 76px); align-items: center; }
+    .marketing-image { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 20px; box-shadow: 0 18px 46px #10254421; }
+    .marketing-copy .eyebrow { color: var(--blue); }
+    .marketing-copy h2 { margin: 12px 0; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.12; letter-spacing: -.035em; }
+    .marketing-copy > p { color: var(--muted); line-height: 1.7; font-size: 1.08rem; }
+    .workflow-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 26px; }
+    .workflow { min-height: 138px; padding: 18px; border: 1px solid #d4e0ef; border-radius: 14px; background: #ffffffc9; }
+    .workflow strong { display: block; margin-bottom: 8px; font-size: 1rem; }
+    .workflow span { color: var(--muted); font-size: .93rem; line-height: 1.55; }
+    .values { background: var(--white); }
+    .value-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .value { padding: 24px; border: 1px solid var(--line); border-radius: 16px; background: #fff; }
+    .value-mark { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; margin-bottom: 16px; background: #eaf1ff; color: var(--blue); font-size: 1.05rem; font-weight: 800; }
+    .value h3 { margin-bottom: 8px; font-size: 1.12rem; }
+    .value p { color: var(--muted); line-height: 1.6; margin-bottom: 0; }
+    .contact { padding: 76px 0; background: linear-gradient(120deg, #0c2850, #154d9d); color: white; }
+    .contact-inner { display: flex; align-items: center; justify-content: space-between; gap: 30px; }
+    .contact h2 { margin: 10px 0; font-size: clamp(2rem, 4vw, 3rem); letter-spacing: -.03em; }
+    .contact p { color: #d2e2fa; margin: 0; line-height: 1.6; }
+    .contact .eyebrow { color: #92c1ff; }
+    .contact .button { flex: 0 0 auto; }
+    footer { padding: 26px 0; background: #06162c; color: #c0cee0; font-size: .92rem; }
+    .footer-inner { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between; }
+    footer a { color: white; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    @media (max-width: 820px) {
+      .hero { min-height: 620px; background-position: 58% center; }
+      .hero::before { background: linear-gradient(90deg, #071b36f5 0%, #071b36e8 52%, #071b3680 100%); }
+      .product-grid, .marketing-layout { grid-template-columns: 1fr; }
+      .marketing-layout .marketing-image { order: 2; }
+      .value-grid { grid-template-columns: 1fr; }
+      .value { display: grid; grid-template-columns: 40px 1fr; column-gap: 14px; }
+      .value-mark { grid-row: span 2; margin-bottom: 0; }
+      .value h3 { align-self: end; }
+    }
+    @media (max-width: 560px) {
+      .container { width: min(100% - 32px, 1180px); }
+      .nav { min-height: 70px; }
+      .brand-logo { width: 103px; }
+      .nav-links { gap: 12px; }
+      .nav-links a { font-size: .85rem; }
+      .nav-links a:not(.nav-cta) { display: none; }
+      .nav-links .nav-cta { padding: 10px 12px; }
+      .hero { min-height: 630px; padding-top: 102px; background-position: 61% center; }
+      .hero::before { background: linear-gradient(90deg, #071b36f7 0%, #071b36e8 68%, #071b3690 100%); }
+      .hero-copy { padding-bottom: 16px; }
+      h1 { font-size: clamp(2.8rem, 13vw, 4.1rem); }
+      .section { padding: 72px 0; }
+      .product-content { padding: 22px; }
+      .workflow-grid { grid-template-columns: 1fr; }
+      .workflow { min-height: 0; }
+      .contact-inner { align-items: flex-start; flex-direction: column; }
+      .contact .button { width: 100%; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Accurix home"><img class="brand-logo" src="https://updates.accurix.in/assets/accurix/accurix-logo.svg" alt="Accurix"></a>
+      <div class="nav-links">
+        <a href="#products">Products</a>
+        <a href="#marketing">Creative &amp; Marketing</a>
+        <a class="nav-cta" href="#contact">Contact us</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-copy">
+          <div class="eyebrow">Software for people and business</div>
+          <h1 id="hero-title">Clear work. Better decisions.</h1>
+          <p>Accurix brings you two focused workspaces: HRMS for your people operations and Smart Finance Manager for accounting and business workflows.</p>
+          <div class="actions">
+            <a class="button button-primary" href="https://updates.accurix.in/updates/">Software Updates</a>
+          </div>
+          <p class="hero-note">Two products, each built around the work your team does every day.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="products" aria-labelledby="products-title">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Accurix workspaces</div>
+          <h2 id="products-title">The right tools for people and finance.</h2>
+          <p>Choose the workspace that fits your team. Each product keeps its own focused workflows and navigation.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <img class="product-image" src="https://updates.accurix.in/assets/accurix/hrms-team.webp" alt="Colleagues reviewing a team work plan together" width="1000" height="562" fetchpriority="high">
+            <div class="product-content">
+              <div class="eyebrow">People &amp; operations</div>
+              <h3>Accurix HRMS</h3>
+              <p>Bring everyday people operations and team work into one employee workspace.</p>
+              <ul class="feature-list">
+                <li><span class="check" aria-hidden="true">✓</span><span>Attendance, leave, work-from-home and overtime requests</span></li>
+                <li><span class="check" aria-hidden="true">✓</span><span>Payroll, payslips and employee self-service</span></li>
+                <li><span class="check" aria-hidden="true">✓</span><span>Tasks, projects, schedules and working status</span></li>
+                <li><span class="check" aria-hidden="true">✓</span><span>Team directory, conversations and daily work reports</span></li>
+              </ul>
+              
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img class="product-image" src="https://updates.accurix.in/assets/accurix/spfm-finance.webp" alt="Finance team reviewing business figures on a laptop" width="1000" height="562" loading="lazy">
+            <div class="product-content">
+              <div class="eyebrow">Finance &amp; business</div>
+              <h3>Smart Finance Manager</h3>
+              <p>Manage core accounting and practical business operations in the SPFM ERP workspace.</p>
+              <ul class="feature-list">
+                <li><span class="check" aria-hidden="true">✓</span><span>Accounts, ledgers, vouchers and financial reports</span></li>
+                <li><span class="check" aria-hidden="true">✓</span><span>Cash, bank, sales, purchase and inventory workflows</span></li>
+                <li><span class="check" aria-hidden="true">✓</span><span>GST and TDS tools with business reporting</span></li>
+                <li><span class="check" aria-hidden="true">✓</span><span>Marketing department workspace with campaign and creative operations</span></li>
+              </ul>
+              
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section marketing" id="marketing" aria-labelledby="marketing-title">
+      <div class="container marketing-layout">
+        <img class="marketing-image" src="https://updates.accurix.in/assets/accurix/marketing-creative.webp" alt="Design team discussing campaign artwork at a screen" width="1000" height="562" loading="lazy">
+        <div class="marketing-copy">
+          <div class="eyebrow">Inside Smart Finance Manager</div>
+          <h2 id="marketing-title">Creative work, with a clear workflow.</h2>
+          <p>The Marketing Department workspace brings campaign coordination and creative services together, while CRM leads and enquiries remain in the shared customer workflow.</p>
+          <div class="workflow-grid">
+            <div class="workflow"><strong>Plan &amp; approve</strong><span>Campaign briefs, HOD review, budgets and actual spend.</span></div>
+            <div class="workflow"><strong>Design &amp; review</strong><span>Graphics, creative briefs, design versions and approvals.</span></div>
+            <div class="workflow"><strong>Prepare for print</strong><span>Print-ready artwork for A4, A5 and business-card formats.</span></div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <section class="section values" aria-labelledby="values-title">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Designed for daily work</div>
+          <h2 id="values-title">Clear workflows. Useful visibility. Human support.</h2>
+          <p>Accurix products help teams keep routine work organised and make the next action easier to see.</p>
+        </div>
+        <div class="value-grid">
+          <article class="value"><span class="value-mark" aria-hidden="true">HR</span><h3>Role-focused workspaces</h3><p>People teams and finance teams can focus on the operations they own.</p></article>
+          <article class="value"><span class="value-mark" aria-hidden="true">FX</span><h3>Operational visibility</h3><p>Keep attendance, approvals, accounts and business activity easier to review.</p></article>
+          <article class="value"><span class="value-mark" aria-hidden="true">CX</span><h3>Support when needed</h3><p>Contact the Accurix support team for product help and account assistance.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-inner">
+        <div>
+          <div class="eyebrow">Talk to Accurix</div>
+          <h2 id="contact-title">Need help choosing a workspace?</h2>
+          <p>Write to our support team and tell us what your business needs.</p>
+        </div>
+        <a class="button button-light" href="mailto:support@accurix.in?subject=Accurix%20product%20enquiry">Email support@accurix.in</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner"><a class="brand" href="#top" aria-label="Accurix home"><img class="brand-logo" src="https://updates.accurix.in/assets/accurix/accurix-logo.svg" alt="Accurix"></a><span>Focused software for people and business.</span><a href="mailto:support@accurix.in">support@accurix.in</a><span>© Accurix 2026</span></div>
+  </footer>
+</body>
+</html>
+
