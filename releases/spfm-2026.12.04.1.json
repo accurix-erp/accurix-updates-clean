@@ -1,0 +1,15 @@
+{
+  "product": "SPFM",
+  "version": "2026.12.04.1",
+  "application_version": "1.2.2",
+  "release_type": "offline_existing_server_update",
+  "download_url": "https://accurix.in/downloads/spfm/Accurix-SPFM-Update-2026.12.04.1.exe",
+  "sha256": "5c3124da3d50ff9b6ca6c5ce54cf409f2284de4715ba146565af08bfb8c96f26",
+  "database_migration": true,
+  "migration": "20261204_totp_once_per_day.sql",
+  "release_notes": [
+    "TOTP verification is required once per local calendar day after a successful authenticator login; password and PIN remain required.",
+    "Includes the additive user_security.totp_verified_date migration.",
+    "Existing-server offline updater with PostgreSQL backup and rollback handling."
+  ]
+}

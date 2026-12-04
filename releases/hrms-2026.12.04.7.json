@@ -1,0 +1,14 @@
+{
+  "product": "HRMS",
+  "version": "2026.12.04.7",
+  "release_type": "offline_existing_server_update",
+  "application_build": "AHRMS-20261204-07",
+  "download_url": "https://accurix.in/downloads/hrms/Accurix-HRMS-Update-2026.12.04.7.exe",
+  "sha256": "c3b904d397a83fb88f9a966ff8291b2e2e5adf1d2961592f190cc689f001a0d0",
+  "database_migration": true,
+  "release_notes": [
+    "Office Stock & Asset Register optional add-on, with opening, receipt, re-equipment, issue, return, re-issue and adjustment transactions.",
+    "Current Stock, pending employee returns, stock ledger, and physical-count reconciliation/history.",
+    "Existing-server offline updater with database backup and rollback handling."
+  ]
+}
