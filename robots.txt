@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://accurix.in/sitemap.xml
