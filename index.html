@@ -207,6 +207,16 @@
       .contact-status:empty { display: none; }
     footer .brand-logo { background: transparent; padding: 0; width: 105px; filter: brightness(0) invert(1); }
     footer .footer-inner { gap: 16px 28px; }
+  
+    .product-menu { position: relative; }
+    .product-menu summary { list-style: none; cursor: pointer; font-weight: 600; color: #304761; padding: 10px 0; }
+    .product-menu summary::-webkit-details-marker { display: none; }
+    .product-menu summary span { margin-left: 3px; }
+    .product-menu summary:focus-visible { outline: 3px solid #7db2ff; outline-offset: 3px; }
+    .product-menu-links { position: absolute; top: 100%; left: 0; z-index: 10; min-width: 160px; padding: 6px; background: white; border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 10px 28px #10254424; }
+    .nav-links .product-menu-links a { display: block; padding: 10px 12px; border-radius: 8px; color: var(--ink); }
+    .nav-links .product-menu-links a:hover, .nav-links .product-menu-links a:focus-visible { background: #eaf1ff; color: var(--blue-dark); }
+    .product-card[id] { scroll-margin-top: 20px; }
   </style>
   <script type="application/ld+json">
   {
@@ -240,7 +250,14 @@
     <nav class="nav container" aria-label="Main navigation">
       <a class="brand" href="#top" aria-label="Accurix home"><img class="brand-logo" src="./assets/accurix/accurix-logo.svg" alt="Accurix"></a>
       <div class="nav-links">
-        <a href="#products">Products</a>
+        <details class="product-menu">
+          <summary>Products <span aria-hidden="true">⌄</span></summary>
+          <div class="product-menu-links">
+            <a href="#hrms">HRMS</a>
+            <a href="#spfm">SPFM</a>
+            <a href="#files">Files</a>
+          </div>
+        </details>
         <a href="#marketing">Creative &amp; Marketing</a>
         <a class="nav-cta" href="#contact">Contact us</a>
       </div>
@@ -267,7 +284,7 @@
           <p>Choose the workspace that fits your team. Each product keeps its own focused workflows and navigation.</p>
         </div>
         <div class="product-grid">
-          <article class="product-card">
+          <article class="product-card" id="hrms" tabindex="-1">
             <img class="product-image" src="./assets/accurix/hrms-team.webp" alt="Colleagues reviewing a team work plan together" width="1000" height="562" fetchpriority="high">
             <div class="product-content">
               <div class="eyebrow">People &amp; operations</div>
@@ -284,7 +301,7 @@
             </div>
           </article>
 
-          <article class="product-card">
+          <article class="product-card" id="spfm" tabindex="-1">
             <img class="product-image" src="./assets/accurix/spfm-finance.webp" alt="Finance team reviewing business figures on a laptop" width="1000" height="562" loading="lazy">
             <div class="product-content">
               <div class="eyebrow">Finance &amp; business</div>
@@ -300,7 +317,7 @@
               
             </div>
           </article>
-          <article class="product-card">
+          <article class="product-card" id="files" tabindex="-1">
             <img class="product-image" src="./assets/accurix/files-workspace.svg" alt="Illustration of the Accurix Files folder workspace" width="1000" height="562" loading="lazy">
             <div class="product-content">
               <div class="eyebrow">Files &amp; storage</div>
@@ -454,6 +471,16 @@
   </script>
 
   <script src="./assets/accurix/contact.js" defer></script>
+<script>
+    (() => {
+      const menu = document.querySelector('.product-menu');
+      menu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => { menu.open = false; }));
+      document.addEventListener('click', event => { if (!menu.contains(event.target)) menu.open = false; });
+      menu.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus(); }
+      });
+    })();
+  </script>
 </body>
 </html>
 
