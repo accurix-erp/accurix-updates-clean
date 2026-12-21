@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 562" role="img" aria-labelledby="title">
+  <title id="title">Accurix Files workspace illustration</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071b36"/><stop offset="1" stop-color="#165aa5"/></linearGradient>
+    <linearGradient id="folder" x2="0" y2="1"><stop stop-color="#72baff"/><stop offset="1" stop-color="#2770ee"/></linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.5" fill="#a9d3ff" opacity=".27"/></pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#00152e" flood-opacity=".35"/></filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1000v562H0z"/><path fill="url(#dots)" d="M0 0h1000v562H0z"/>
+  <circle cx="120" cy="500" r="210" fill="#2182ee" opacity=".13"/><circle cx="880" cy="60" r="180" fill="#89c8ff" opacity=".1"/>
+  <g filter="url(#shadow)">
+    <rect x="128" y="80" width="744" height="402" rx="24" fill="#f5f8fd"/>
+    <path d="M152 80h134v402H152a24 24 0 0 1-24-24V104a24 24 0 0 1 24-24" fill="#102e50"/>
+    <circle cx="167" cy="122" r="15" fill="#66b9ff"/><path d="m159 124 8-13 8 13h-5l-3-5-3 5z" fill="#102e50"/>
+    <g fill="#91b5de"><rect x="151" y="165" width="99" height="9" rx="4"/><rect x="151" y="199" width="75" height="9" rx="4"/><rect x="151" y="233" width="90" height="9" rx="4"/></g>
+    <rect x="317" y="108" width="364" height="30" rx="10" fill="#dce7f5"/>
+    <rect x="317" y="162" width="192" height="15" rx="6" fill="#183c65"/>
+    <g fill="#fff" stroke="#d4e1f0"><rect x="317" y="199" width="246" height="110" rx="14"/><rect x="583" y="199" width="246" height="110" rx="14"/><rect x="317" y="327" width="246" height="110" rx="14"/><rect x="583" y="327" width="246" height="110" rx="14"/></g>
+    <g fill="url(#folder)"><path d="M339 224a7 7 0 0 1 7-7h20l9 10h30a7 7 0 0 1 7 7v30a7 7 0 0 1-7 7h-59a7 7 0 0 1-7-7z"/><path d="M605 224a7 7 0 0 1 7-7h20l9 10h30a7 7 0 0 1 7 7v30a7 7 0 0 1-7 7h-59a7 7 0 0 1-7-7z"/></g>
+    <g fill="#d1dff0"><rect x="424" y="231" width="107" height="8" rx="4"/><rect x="424" y="248" width="70" height="7" rx="3"/><rect x="690" y="231" width="107" height="8" rx="4"/><rect x="690" y="248" width="70" height="7" rx="3"/></g>
+    <g fill="#e1ecfc"><rect x="341" y="344" width="45" height="64" rx="6"/><rect x="607" y="344" width="45" height="64" rx="6"/></g>
+    <g stroke="#6997d0" stroke-width="5" stroke-linecap="round"><path d="M350 362h27m-27 12h27m-27 12h18m247-24h27m-27 12h27m-27 12h18"/></g>
+    <g fill="#d1dff0"><rect x="400" y="360" width="130" height="8" rx="4"/><rect x="400" y="377" width="85" height="7" rx="3"/><rect x="666" y="360" width="130" height="8" rx="4"/><rect x="666" y="377" width="85" height="7" rx="3"/></g>
+  </g>
+</svg>
